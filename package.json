@@ -1,0 +1,11 @@
+{
+  "name": "sunlock-staircase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SUNLOCK STAIRCASE — a bright dawn canal-lock card game for make.fun best-card-game-20261218-0000.",
+  "scripts": {
+    "serve": "node serve.ts",
+    "bot": "node tools/bot-test.mjs"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.devtools/
+out/
+*.log
+best-card-game-20261218-0000-kit/
+kit.tar.gz
+fb3-card2-transcripts.tar.gz
